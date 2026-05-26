@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Gemini Slingshot 12121",
+  "description": "Visualizador interactivo de cámara web que analiza y dibuja el esqueleto completo de tus manos utilizando MediaPipe en tiempo real.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
